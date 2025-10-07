@@ -1,24 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="SecondKadaiApp" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="名前を入力してください" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6vw-AF-EIe">
+                                <rect key="frame" x="57.666666666666657" y="218" width="278" height="31.333333333333343"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="27"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="名前を入力" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="chh-a2-GwW">
+                                <rect key="frame" x="110" y="349.33333333333331" width="173" height="46.666666666666686"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="31"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="g4f-xo-pLc">
+                                <rect key="frame" x="168.66666666666666" y="495.99999999999994" width="56" height="34.333333333333314"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="次へ"/>
+                                <connections>
+                                    <segue destination="g9I-Ge-V5n" kind="show" id="b57-f3-htT"/>
+                                </connections>
+                            </button>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6vw-AF-EIe" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="CGn-xI-zGe"/>
+                            <constraint firstItem="chh-a2-GwW" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="Fk2-Qb-3O6"/>
+                            <constraint firstItem="6vw-AF-EIe" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="100" id="GRX-nl-LcN"/>
+                            <constraint firstItem="g4f-xo-pLc" firstAttribute="top" secondItem="chh-a2-GwW" secondAttribute="bottom" constant="100" id="Mm7-r3-f0l"/>
+                            <constraint firstItem="chh-a2-GwW" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="euE-58-UyE"/>
+                            <constraint firstItem="g4f-xo-pLc" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="l56-0z-tJk"/>
+                            <constraint firstItem="chh-a2-GwW" firstAttribute="top" secondItem="6vw-AF-EIe" secondAttribute="bottom" constant="100" id="lga-4X-9JD"/>
+                            <constraint firstItem="g4f-xo-pLc" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="qeh-64-N3b"/>
+                            <constraint firstItem="6vw-AF-EIe" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="wwr-ei-DCB"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="userName" destination="chh-a2-GwW" id="wFb-KA-zB2"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="-135.1145038167939" y="92.957746478873247"/>
+        </scene>
+        <!--Konnichiwa View Controller-->
+        <scene sceneID="yh1-Mr-2f5">
+            <objects>
+                <viewController id="g9I-Ge-V5n" customClass="KonnichiwaViewController" customModule="SecondKadaiApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="TH0-7w-uka">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mSX-yb-3Bv">
+                                <rect key="frame" x="168.66666666666666" y="295.66666666666669" width="56" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="戻る"/>
+                                <connections>
+                                    <segue destination="n1G-XX-0ox" kind="unwind" unwindAction="unwind:" id="otW-XY-sC1"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="こんにちは" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hp2-5A-7BQ">
+                                <rect key="frame" x="121.66666666666669" y="159" width="150" height="36.666666666666657"/>
+                                <fontDescription key="fontDescription" name="Impact" family="Impact" pointSize="30"/>
+                                <color key="textColor" systemColor="systemMintColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="1Cb-jm-0OS"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="mSX-yb-3Bv" firstAttribute="centerX" secondItem="TH0-7w-uka" secondAttribute="centerX" id="0kV-TZ-7w2"/>
+                            <constraint firstItem="hp2-5A-7BQ" firstAttribute="centerX" secondItem="TH0-7w-uka" secondAttribute="centerX" id="9PR-53-4Rs"/>
+                            <constraint firstItem="hp2-5A-7BQ" firstAttribute="top" secondItem="1Cb-jm-0OS" secondAttribute="top" constant="100" id="ZeR-Jn-Lqb"/>
+                            <constraint firstItem="mSX-yb-3Bv" firstAttribute="top" secondItem="hp2-5A-7BQ" secondAttribute="bottom" constant="100" id="buf-vd-u9e"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="5Ly-3W-wgM"/>
+                    <connections>
+                        <outlet property="label" destination="hp2-5A-7BQ" id="p59-My-IE0"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="nnO-ye-jl4" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="n1G-XX-0ox" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="628" y="111"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemMintColor">
+            <color red="0.0" green="0.78431372549019607" blue="0.70196078431372544" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
 </document>
